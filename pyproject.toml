@@ -8,13 +8,13 @@ license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.162.0",
-    "inspect-ai>=0.3.286",
-    "openai>=3.40.0",
-    "pydantic>=2.14.1",
-    "pyyaml>=6.0.3",
-    "typer>=0.27.3",
-    "uvicorn[standard]>=0.54.0",
+    "fastapi>=0.165.0",
+    "inspect-ai>=0.3.294",
+    "openai>=3.62.2",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "typer>=0.29.3",
+    "uvicorn[standard]>=0.55.0",
 ]
 
 [project.urls]
@@ -25,18 +25,18 @@ Repository = "https://github.com/gianlucamazza/enclosure"
 enclosure = "enclosure.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.13.6,<0.14.0"]
+requires = ["uv_build>=0.13.12,<0.14.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "matplotlib>=3.11.2",
     "mypy>=2.4.1",
     "pillow>=13.0.0",
     "pytest>=9.2.0",
-    "ruff>=0.17.3",
-    "streamlit>=1.66.0",
+    "ruff>=0.17.6",
+    "streamlit>=1.68.0",
 ]
 
 [tool.pytest.ini_options]
